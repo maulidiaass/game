@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neon Snake Game</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <section class="info-panel">
+      <h1>Neon Snake</h1>
+      <p>Gunakan tombol panah atau WASD untuk menggerakkan ular.</p>
+      <p>Ambil titik biru dan hindari menabrak tubuh sendiri atau tembok.</p>
+      <div class="score-board">
+        <span>Skor:</span> <strong id="score">0</strong>
+      </div>
+      <button id="restartButton">Mulai Lagi</button>
+    </section>
+
+    <section class="canvas-frame">
+      <canvas id="gameCanvas" width="600" height="600"></canvas>
+      <div class="hint">Tekan tombol panah atau WASD</div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
