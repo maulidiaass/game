@@ -10,6 +10,6 @@ Game ular sederhana dengan tema neon kuning dan biru.
 
 ## File
 
-- `index.html` - halaman game utama
+- `index.html` - halaman game utama yang memuat CSS dan JS secara otomatis berdasarkan folder saat ini
 - `styles.css` - gaya visual neon kuning dan biru
 - `script.js` - logika permainan ular

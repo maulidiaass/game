@@ -4,7 +4,6 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Neon Snake Game</title>
-  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <main class="game-shell">
@@ -16,6 +15,9 @@
         <span>Skor:</span> <strong id="score">0</strong>
       </div>
       <button id="restartButton">Mulai Lagi</button>
+      <div class="file-info">
+        Folder saat ini: <span id="folderName">...</span>
+      </div>
     </section>
 
     <section class="canvas-frame">
@@ -24,6 +26,21 @@
     </section>
   </main>
 
-  <script src="script.js"></script>
+  <script>
+    const path = window.location.pathname.replace(/\\/g, '/');
+    const basePath = path.substring(0, path.lastIndexOf('/') + 1);
+    const folderName = basePath.slice(0, -1).split('/').pop() || '.';
+    const folderNameEl = document.getElementById('folderName');
+    if (folderNameEl) folderNameEl.textContent = folderName;
+
+    const link = document.createElement('link');
+    link.rel = 'stylesheet';
+    link.href = `${basePath}styles.css`;
+    document.head.appendChild(link);
+
+    const gameScript = document.createElement('script');
+    gameScript.src = `${basePath}script.js`;
+    document.body.appendChild(gameScript);
+  </script>
 </body>
 </html>
